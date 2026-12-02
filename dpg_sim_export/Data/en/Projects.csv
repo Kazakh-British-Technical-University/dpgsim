@@ -35,3 +35,39 @@ P32,Essential support only,"We don't have enough resources for the full scale su
 P33,Phone and email customer support,We will conduct a customer support via both phone and email.
 P34,Support with LiveOPS,"We will not only make a support up and running, but also establish regular events and activities for our clients (LiveOPS)."
 P35,Outsourced support,We no need our team to make a customer support. Let's hire an outsource company to make it for us!
+P36,Review local donation reports,Summarize published donation patterns to define an initial food rescue problem.
+P37,Interview community kitchens,"Ask kitchens and donors about quantities, collection times and unmet needs."
+P38,Study pickup constraints,"Investigate connectivity, device access and the information needed for safe handovers."
+P39,Map the complete donation journey,Combine interviews and technical trials to study the route from donor to kitchen.
+P40,Build a pickup mockup,Create a simple donation listing and pickup confirmation flow for early feedback.
+P41,Coordinate a manual pilot,Match a few donations by hand to learn what volunteers need from the service.
+P42,Test offline confirmations,Prototype a local queue that synchronizes pickup confirmations after reconnection.
+P43,Build a small end to end pilot,"Connect listings, volunteer assignments and kitchen confirmations in one trial."
+P44,Write the volunteer mission,Explain who the service supports and what a dependable food pickup means.
+P45,Set shared pickup routines,"Agree on task ownership, backup contacts and regular volunteer coordination."
+P46,Train partner coordinators,"Practice handovers and issue reporting with donors, volunteers and kitchen staff."
+P47,Develop a volunteer support program,"Prepare onboarding, shared responsibilities and backup coordination for the team."
+P48,Ship a basic donation board,"Release listings quickly with minimal handover support, increasing coordination strain."
+P49,Add verified donation details,Build date checks and a clear review step for uncertain donation information.
+P50,Test kitchen confirmation flows,Make receipt confirmation easy for kitchens and collect feedback from the pilot.
+P51,Run a supervised rescue pilot,Trial the complete MVP with partners and review safety and usability problems.
+P52,Interview current kitchen users,Learn which parts of the pilot work for kitchens already using the service.
+P53,Visit prospective food donors,Explain the service to shops and restaurants and record their adoption concerns.
+P54,Validate underserved routes,Test access and pickup expectations with kitchens beyond the central district.
+P55,Organize a partner validation program,Coordinate broad partner trials to understand adoption and build lasting contacts.
+P56,Simplify donation entry,Reduce confusing fields while retaining the information required for a handover.
+P57,Develop shared support tools,Build clearer partner workflows and shared issue handling for the team.
+P58,Expand kitchen preferences,"Add useful pickup preferences, accepting more configuration work for coordinators."
+P59,Build flexible matching workflows,Support more partner needs while accepting a larger ongoing maintenance burden.
+P60,Prepare reuse documentation,"Explain installation, the open license and how another community can adapt the platform."
+P61,Assign review responsibilities,Give team members clear ownership of evidence and reviewer communication.
+P62,Assemble existing review evidence,Organize current project materials without adding new research or outreach.
+P63,Review safeguards with partners,Check the submission against partner needs and explain responsible data sharing.
+P64,Introduce the pilot to new partners,Present the supported launch scope to donors and kitchens ready to participate.
+P65,Release with minimal support,"Publish the pilot with limited help coverage, placing more strain on coordinators."
+P66,Release to a small kitchen group,Launch with a focused group and learn from a manageable number of handovers.
+P67,Coordinate a broader supervised launch,"Combine partner outreach and technical preparation, accepting a heavier support load."
+P68,Maintain the current service,Keep existing pickup routines running without expanding features or outreach.
+P69,Expand service hours,Offer longer coverage at the cost of additional coordination pressure.
+P70,Extend routes before recruiting,Reach more collection points while taking on substantial volunteer workload.
+P71,Fund volunteer onboarding,Invest in training and backup coverage to strengthen the operating team.
